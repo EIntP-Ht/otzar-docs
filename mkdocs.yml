@@ -1,0 +1,8 @@
+site_name: otzar
+site_description: Schatzhaus der EIntP — Wissensspeicher und Wiki-Engine.
+
+nav:
+  - Home: index.md
+
+theme:
+  name: readthedocs
